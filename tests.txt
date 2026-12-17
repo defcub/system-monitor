@@ -1,0 +1,11 @@
+test_01_metrics (test_monitor.Tests.test_01_metrics) ... ok
+test_02_bad_path (test_monitor.Tests.test_02_bad_path) ... ok
+test_03_roundtrip (test_monitor.Tests.test_03_roundtrip) ... ok
+test_04_bad_json (test_monitor.Tests.test_04_bad_json) ... ok
+test_05_gui (test_monitor.Tests.test_05_gui) ... ok
+test_06_gui_invalid_path (test_monitor.Tests.test_06_gui_invalid_path) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.200s
+
+OK
